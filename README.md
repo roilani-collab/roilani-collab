@@ -1,6 +1,6 @@
 # Hey! I'm Roi Laniado 
 
-I'm a third year Industrial Engineering and Management student at Ben Gurion University, specializing in Intelligent Systems.
+I'm a fourth year Industrial Engineering and Management student at Ben Gurion University, specializing in Intelligent Systems.
 
 I enjoy working on projects that combine data, logic, and real world problem solving, especially in data analysis, information systems, simulation, optimization, security analysis, and technology driven process improvement.
 
@@ -8,13 +8,12 @@ What I like most is taking a real operational problem, breaking it down, and tur
 
 ## About Me
 
-* 🎓 Third year Industrial Engineering and Management student at Ben Gurion University
+* 🎓 Fourth year Industrial Engineering and Management student at Ben Gurion University
 * 🧠 Specializing in Intelligent Systems
 * 📊 Interested in Data Analysis, Information Systems, Simulation, Optimization, Security Analysis, and AI
 * 🛠️ Building projects with Python, SQL, C#, Excel, Power BI, and data driven tools
 * 📈 I enjoy combining analytical thinking, technology, and practical problem solving
 * 🪖 Active combat reservist with operational experience in high pressure environments
-* 🎯 Currently looking for a student position in data analysis, operations, information systems, optimization, security analysis, or related technology roles
 
 ## Tech Stack
 
@@ -85,18 +84,6 @@ Distributed Constraint Optimization Problem experiments comparing DSA C, MGM, MG
 * Compared multiple distributed optimization algorithms
 * Generated reproducible problem instances for experiment analysis
 * Analyzed solution quality, convergence behavior, and solution cost performance
-
-## Currently Looking For
-
-I'm currently looking for a student position in:
-
-* Data Analysis
-* Information Systems
-* Operations and Process Improvement
-* Simulation
-* Optimization
-* Security Analysis
-* AI and Intelligent Systems
 
 ## Connect With Me
 
